@@ -1,0 +1,12 @@
+# Chặn môi trường ảo Python
+.venv/
+venv/
+ENV/
+
+# Chặn cấu hình riêng của VS Code
+.vscode/
+
+# Chặn các file build rác của Flutter/Dart (nếu có ở ngoài)
+build/
+.dart_tool/
+.packages
